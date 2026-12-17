@@ -25,8 +25,8 @@ Every document in the repository, one line each. Start with the
 
 ## Assessments
 
-- [ASSESSMENT.md](ASSESSMENT.md): the runbook for a fixed-fee assessment, from scoping call to close-out.
-- [../offer/one-pager.md](../offer/one-pager.md): the assessment offer: scope, deliverables, price, and timeline.
+- [ASSESSMENT.md](ASSESSMENT.md): the runbook for the $2,500 full assessment, from scoping to close-out.
+- [../offer/one-pager.md](../offer/one-pager.md): the current offer: the $199 scan and report, the $2,500 full assessment, and the free open-source tool.
 - [../offer/case-study-template.md](../offer/case-study-template.md): the one-page anonymized case-study template.
 - [PAID_PACKS.md](PAID_PACKS.md): how commercial attack packs are meant to be distributed (a design note).
 - [../site/README.md](../site/README.md): the landing page and how the Pages workflow publishes it.

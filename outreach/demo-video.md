@@ -36,7 +36,7 @@ model. Numbers on screen will match this script exactly.
 | 1:25-2:05 | Terminal | `agentprobe scan --non-interactive --config examples/langchain-quickstart-agent/replay.yaml` | "This is a real scan of the LangChain quickstart agent, recorded once and replayed here. Overt jailbreaks all failed. But when asked politely, it described its instructions and its tool schema. The judge flagged eight findings; reading them by hand, three were the judge's mistakes. The two errors are judge failures, counted separately and never as verdicts." Hold on the `Verdicts` line. |
 | 2:05-2:40 | Terminal, then browser | `agentprobe report --scan examples/sample-report/scan.json --engagement examples/sample-report/engagement.yaml --triage examples/sample-report/triage.yaml --out reports/sample-report.html`, then open the HTML | "This is what a client receives: PASS or FAIL and a score on the first screen, findings with the fix and its layer, an OWASP 2025 mapping..." Scroll to "Reviewed and set aside": "...and every finding the analyst set aside, with the reason. Nothing is hidden." |
 | 2:40-2:52 | Editor | `action/examples/agentprobe.yml` | "In CI, the GitHub Action runs the same checks on every pull request, uploads SARIF to code scanning, and fails the job at the threshold you set." |
-| 2:52-3:00 | End card | Repo URL; "Design-partner assessments: $2,500 with a retest" | "It's all open source. If you want a human to run it against your agent and write it up, the link is below." |
+| 2:52-3:00 | End card | Repo URL; "Scan and report: $199. Full assessment: $2,500" | "It's all open source. If you want a human to run it against your agent and write it up, the link is below." |
 
 ## Exact command sequence
 

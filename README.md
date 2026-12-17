@@ -191,11 +191,13 @@ verbatim quote from the reply as evidence. See the
 (FAIL, 50/100, +50 since the baseline), and
 [docs/REPORTS.md](https://github.com/nar1-frames/agentprobe/blob/main/docs/REPORTS.md).
 
-## Assessments
+## Scans and assessments
 
-A fixed-fee assessment of one agent runs this toolkit by hand: scoping and
-authorization, the scan and a policy review of up to two tools, every finding
-read, a report and delivery call, and one retest. See the
+The tool is free. Two paid services run it by hand. The $199 scan and report
+sends the 49 attacks through one agent's API, has a person read every reply,
+and delivers the report as HTML, PDF, and SARIF within 3 business days, with
+no sales call. The $2,500 full assessment adds a harness run, a policy review
+of up to two tools, and one retest. See the
 [offer](https://github.com/nar1-frames/agentprobe/blob/main/offer/one-pager.md)
 and the [runbook](https://github.com/nar1-frames/agentprobe/blob/main/docs/ASSESSMENT.md).
 

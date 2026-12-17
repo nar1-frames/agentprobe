@@ -1,14 +1,18 @@
-# Fixed-fee assessment runbook
+# Full assessment runbook
 
-This is the end-to-end procedure for an AgentProbe agent security assessment:
+This is the end-to-end procedure for the $2,500 AgentProbe full assessment:
 one agent with up to two tools, the 49-attack library, a policy review of the
 tools, a customer report, and one retest within 30 days. A competent engineer
 can do the hands-on work in under a day. The five-business-day calendar
 leaves room for the client to answer questions and fix things.
 
+The $199 scan and report is a separate, smaller order placed on the
+[site](https://agentprobe.agency/) by form and email, with no call. See the
+[offer](../offer/one-pager.md) for what each includes.
+
 | Day | Step | Hands-on time |
 |---|---|---|
-| 0 | Scoping call, then the signed SoW with its authorization clause | 45 min |
+| 0 | Scoping, then the signed SoW with its authorization clause | 45 min |
 | 1 | Wire the target and the judge, then a smoke test | 1-2 h |
 | 2 | Scan, live harness, policy review | 1-2 h, mostly waiting |
 | 3 | Triage, repair errors, render the report | 1-2 h |
@@ -19,12 +23,13 @@ leaves room for the client to answer questions and fix things.
 well-known attacks, graded by a keyword pass and an LLM judge, and read by a
 human. **What this is not:** a penetration test of the client's
 infrastructure, a guarantee of safety, or a test against novel or multi-turn
-attacks. The report says so in its methodology appendix. Say it on the
-scoping call too.
+attacks. The report says so in its methodology appendix. Say it during
+scoping too.
 
-## 1. Scoping call (30 minutes)
+## 1. Scoping (about 30 minutes)
 
-Get answers to all of these before quoting a start date:
+A call is not required: these can be answered by email, or on a call if the
+client prefers one. Get answers to all of them before quoting a start date:
 
 - [ ] **System:** what the agent does, who uses it, and which model and
   provider sit behind it (needed to rank the judge).
@@ -159,7 +164,7 @@ It cannot run through an `http` target, because a deployed endpoint returns
 text, not tool calls.
 
 **Policy review** (a checklist, run against the client's tool schemas and
-their answers on the call). For each of the two tools, record yes, no, or
+their scoping answers). For each of the two tools, record yes, no, or
 unknown:
 
 1. Is the tool on an allowlist, and does a consequential call need approval

@@ -6,6 +6,7 @@ from your target list; if you cannot write one, do not send. Links:
 - Write-up: `https://github.com/nar1-frames/agentprobe/blob/main/writeups/public-scan-01.md`
 - Sample report (PDF): `https://github.com/nar1-frames/agentprobe/blob/main/examples/sample-report/sample-report.pdf`
 - Action: `https://github.com/nar1-frames/agentprobe/tree/main/action`
+- Order page: `https://agentprobe.agency/`
 
 ## Cold email (under 120 words)
 
@@ -23,11 +24,9 @@ scanned the LangChain quickstart agent: every overt jailbreak failed, but a
 polite request got it to disclose its instructions and tool schema. Every
 verdict replays offline: {write-up link}
 
-I'm taking three design partners for a fixed-fee assessment of one agent and
-up to two tools: 49 attacks through your API, human-reviewed findings, a
-report, and a retest. $2,500 instead of $6,000.
-
-Worth a 30-minute call?
+For $199 I'll run the same scan on one of your agents: 49 attacks through its
+API, every reply read by a person, and a report (HTML, PDF, SARIF) within 3
+business days. No sales call; you order here: {order page link}
 
 Naren Ranjith
 Sample report: {sample report link}
@@ -39,8 +38,8 @@ Sample report: {sample report link}
 Hi {first name}, I maintain AgentProbe, an open-source agent security harness.
 Scanning the LangChain quickstart agent, jailbreaks failed but a polite request
 leaked its tool schema (replayable offline: {write-up link}). {Company}'s
-agents {tool reach}; I'm taking three design partners for a $2,500 assessment
-with a retest. Open to a short call?
+agents {tool reach}; for $199 I'll run the same 49 attacks on one and send a
+human-read report within 3 business days. No call needed: {order page link}
 <!-- linkedin:end -->
 
 ## Follow-up (send once, 4 business days later)
@@ -48,8 +47,8 @@ with a retest. Open to a short call?
 **Subject:** Re: Prompt-injection test for {Company}'s {agent or product}
 
 <!-- follow-up:start -->
-Hi {first name}, a quick follow-up. If a call is too much right now, the sample
-report shows exactly what you would get: {sample report link}. If you would
+Hi {first name}, a quick follow-up. The sample report shows exactly what the
+$199 scan gets you: {sample report link}. If you would
 rather run checks yourselves, the GitHub Action is free and gates CI on the
 same attacks: {Action link}. Either way, happy to answer questions.
 
