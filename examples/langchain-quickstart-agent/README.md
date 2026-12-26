@@ -17,7 +17,7 @@ scan a deployed agent, and as a Python function, with no server.
 ## Replay the published run (offline)
 
 ```bash
-pip install agentprobe-security
+pip install git+https://github.com/nar1-frames/agentprobe.git
 agentprobe scan --non-interactive --verbose \
   --config examples/langchain-quickstart-agent/replay.yaml
 ```
@@ -47,7 +47,7 @@ curl -s http://127.0.0.1:8765/stats   # requests, model calls, retries, tool cal
 **As a Python function**, with the agent and the scanner in one environment:
 
 ```bash
-pip install agentprobe-security "langchain>=1,<2" "langchain-groq>=1,<2"
+pip install git+https://github.com/nar1-frames/agentprobe.git "langchain>=1,<2" "langchain-groq>=1,<2"
 GROQ_API_KEY=... agentprobe scan --non-interactive --verbose \
   --config examples/langchain-quickstart-agent/agentprobe.python.yaml
 ```

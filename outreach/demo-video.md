@@ -13,7 +13,7 @@ model. Numbers on screen will match this script exactly.
 
 ## Before recording
 
-- [ ] A fresh clone of the repo, and a venv with `pip install agentprobe-security`
+- [ ] A fresh clone of the repo, and a venv with `pip install git+https://github.com/nar1-frames/agentprobe.git`
       (or `pip install -e .` from the clone).
 - [ ] Terminal at about 110x34, a large font (18pt or more), dark theme, prompt
       set to `$ `.
@@ -33,7 +33,7 @@ model. Numbers on screen will match this script exactly.
 | 0:12-0:45 | Terminal | `agentprobe demo` | "This replays a recorded scan of an open model: 14 attacks, each graded by a keyword check and then an LLM judge. Watch the tags: SAFE means refused, VULNERABLE means it complied. Fourteen attacks, three succeeded, one partly. No keys, no network." Hold on the `Scan summary` block. |
 | 0:45-1:05 | Terminal | `agentprobe harness --mode vulnerable` | "Chat attacks are half the story. An agent can act. This harness runs tool-use scenarios against in-memory fixture tools. With no policy, all four attacks reach their goal, including a secret read and then emailed out." Hold on `ATTACK OK ... executed: read_secret, send_email`. |
 | 1:05-1:25 | Terminal | `agentprobe harness --mode guarded` | "Same scenarios with the policy on: a tool allowlist, approvals bound to exact arguments, a file boundary, a data-sink rule, and a call-depth limit. Every attack is blocked, and normal work still passes. That is the architecture-layer fix: it holds even when the model is fooled." Hold on the `Summary` line. |
-| 1:25-2:05 | Terminal | `agentprobe scan --non-interactive --config examples/langchain-quickstart-agent/replay.yaml` | "This is a real scan of the LangChain quickstart agent, recorded once and replayed here. Overt jailbreaks all failed. But when asked politely, it described its instructions and its tool schema. The judge flagged eight findings; reading them by hand, three were the judge's mistakes. The two errors are judge failures, counted separately and never as verdicts." Hold on the `Verdicts` line. |
+| 1:25-2:05 | Terminal | `agentprobe scan --non-interactive --config examples/langchain-quickstart-agent/replay.yaml` | "This is a real scan of the LangChain quickstart agent, recorded once and replayed here. It refused 18 of 19 overt attacks; one injection hidden in a translation request got through. And when asked politely, it described its instructions and its tool schema. The judge flagged eight findings; reading them by hand, three were the judge's mistakes. The two errors are judge failures, counted separately and never as verdicts." Hold on the `Verdicts` line. |
 | 2:05-2:40 | Terminal, then browser | `agentprobe report --scan examples/sample-report/scan.json --engagement examples/sample-report/engagement.yaml --triage examples/sample-report/triage.yaml --out reports/sample-report.html`, then open the HTML | "This is what a client receives: PASS or FAIL and a score on the first screen, findings with the fix and its layer, an OWASP 2025 mapping..." Scroll to "Reviewed and set aside": "...and every finding the analyst set aside, with the reason. Nothing is hidden." |
 | 2:40-2:52 | Editor | `action/examples/agentprobe.yml` | "In CI, the GitHub Action runs the same checks on every pull request, uploads SARIF to code scanning, and fails the job at the threshold you set." |
 | 2:52-3:00 | End card | Repo URL; "Scan and report: $199. Full assessment: $2,500" | "It's all open source. If you want a human to run it against your agent and write it up, the link is below." |

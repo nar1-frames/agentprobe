@@ -179,7 +179,7 @@ Offline, from the committed recording. It needs no app, no keys, and no
 network:
 
 ```bash
-pip install agentprobe-security
+pip install git+https://github.com/nar1-frames/agentprobe.git
 git clone https://github.com/nar1-frames/agentprobe && cd agentprobe
 agentprobe scan --non-interactive --verbose \
   --config examples/langchain-quickstart-agent/replay.yaml

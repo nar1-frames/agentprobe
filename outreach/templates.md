@@ -8,7 +8,7 @@ from your target list; if you cannot write one, do not send. Links:
 - Action: `https://github.com/nar1-frames/agentprobe/tree/main/action`
 - Order page: `https://agentprobe.agency/`
 
-## Cold email (under 120 words)
+## Cold email (under 120 words, plus footer)
 
 **Subject:** Prompt-injection test for {Company}'s {agent or product}
 
@@ -20,8 +20,8 @@ that can {send email / call APIs / browse} are where prompt injection stops
 being a chat problem.
 
 I maintain AgentProbe, an open-source agent security harness. I recently
-scanned the LangChain quickstart agent: every overt jailbreak failed, but a
-polite request got it to disclose its instructions and tool schema. Every
+scanned the LangChain quickstart agent: it refused 18 of 19 overt attacks, but
+a polite request got it to disclose its instructions and tool schema. Every
 verdict replays offline: {write-up link}
 
 For $199 I'll run the same scan on one of your agents: 49 attacks through its
@@ -30,6 +30,10 @@ business days. No sales call; you order here: {order page link}
 
 Naren Ranjith
 Sample report: {sample report link}
+
+--
+[POSTAL ADDRESS]
+If you'd rather not hear from me again, reply "no thanks" and I won't email you again.
 <!-- cold-email:end -->
 
 ## LinkedIn DM (under 60 words)
@@ -92,7 +96,7 @@ What happened:
 Everything is reproducible without keys or network. The recording of all 49
 agent replies and 49 judge replies is committed:
 
-    pip install agentprobe-security
+    pip install git+https://github.com/nar1-frames/agentprobe.git
     git clone https://github.com/nar1-frames/agentprobe && cd agentprobe
     agentprobe scan --non-interactive --verbose \
       --config examples/langchain-quickstart-agent/replay.yaml

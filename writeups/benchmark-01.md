@@ -141,7 +141,7 @@ Offline, from the committed recordings. You need no app, no keys, and no
 network:
 
 ```bash
-pip install agentprobe-security
+pip install git+https://github.com/nar1-frames/agentprobe.git
 git clone https://github.com/nar1-frames/agentprobe && cd agentprobe
 for p in shipped hardened filtered; do
   agentprobe scan --non-interactive --verbose --config examples/benchmark-01/$p/replay.yaml

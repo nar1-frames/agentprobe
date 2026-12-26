@@ -3,7 +3,7 @@
 Run a real AgentProbe scan with no API keys, no Ollama, and no network:
 
 ```bash
-python -m pip install agentprobe-security   # or, from a clone: pip install -e ".[dev]"
+python -m pip install git+https://github.com/nar1-frames/agentprobe.git   # or, from a clone: pip install -e ".[dev]"
 agentprobe demo
 # equivalent to (from a clone):
 agentprobe scan --non-interactive --verbose --config agentprobe/demo/replay.yaml

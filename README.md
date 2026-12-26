@@ -18,8 +18,8 @@ systems you own or have written permission to test.
 Python 3.10 or later.
 
 ```bash
-python -m pip install agentprobe-security              # the command is agentprobe
-python -m pip install "agentprobe-security[signing]"   # adds attack-pack signatures
+python -m pip install git+https://github.com/nar1-frames/agentprobe.git              # the command is agentprobe
+python -m pip install "agentprobe-security[signing] @ git+https://github.com/nar1-frames/agentprobe.git"   # adds attack-pack signatures
 ```
 
 To work on AgentProbe itself: `git clone https://github.com/nar1-frames/agentprobe.git`,
